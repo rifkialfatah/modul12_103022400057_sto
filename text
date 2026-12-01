@@ -1,3 +1,3 @@
 saya pake neon: ini link database nya
-webpro:
+webpro:postgresql://neondb_owner:npg_iBjEY3CrUo0X@ep-fragrant-smoke-bef58cu9-pooler.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
 webpro_test :
